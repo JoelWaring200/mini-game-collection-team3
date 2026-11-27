@@ -18,8 +18,8 @@ namespace MiniGameCollection.Games2026.Team03
         bool Player1Hovering = false;
         bool Player2Hovering = false;
 
-        bool Player1Holding = false;
-        bool Player2Holding = false;
+        public bool Player1Holding = false;
+        public bool Player2Holding = false;
 
         private SpriteRenderer spriteRenderer;
         private Collider2D objectCollider;
